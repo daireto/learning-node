@@ -1,0 +1,248 @@
+[
+  {
+    "id": "3f1c2e7a-9b4d-4a6e-8c2f-1d5b7e9a0c11",
+    "title": "The Shawshank Redemption",
+    "year": "1994",
+    "genre": [
+      "Drama"
+    ],
+    "director": "Frank Darabont",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDFkYTc0MGEtZmNhMC00ZDIzLWFmNTEtODM1ZmRlYWMwMWFmXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg"
+  },
+  {
+    "id": "a8b9d6f4-2c3e-4d91-9f6a-7b2e1c0d5f22",
+    "title": "The Godfather",
+    "year": "1972",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Francis Ford Coppola",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2MyNjYxNmUtYTAwNi00MTYxLWJmNWYtYzZlODY3ZTk3OTFlXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "5d7e9a1b-8c4f-4e2a-b6d3-9f0a2c7e1b33",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "genre": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "director": "Christopher Nolan",
+    "country": "United States, United Kingdom",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg"
+  },
+  {
+    "id": "c1e4f8a9-7b2d-4c6f-9a1e-3d5b7c0f2a44",
+    "title": "The Godfather: Part II",
+    "year": "1974",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Francis Ford Coppola",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWMwMGQzZTItY2JlNC00OWZiLWIyMDctNDk2ZDQ2YjRjMWQ0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "9a2c7e5d-1f4b-4d8a-8c3e-6b0f2d1a5e55",
+    "title": "12 Angry Men",
+    "year": "1957",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Sidney Lumet",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWU4N2FjNzYtNTVkNC00NzQ0LTg0MjAtYTJlMjFhNGUxZDFmXkEyXkFqcGdeQXVyNjc1NTYyMjg@._V1_SX300.jpg"
+  },
+  {
+    "id": "7b3d1e9f-4a6c-4f2b-9d8e-2c5a0f7b6d66",
+    "title": "Schindler's List",
+    "year": "1993",
+    "genre": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "director": "Steven Spielberg",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDE4OTMxMTctNmRhYy00NWE2LTg3YzItYTk3M2UwOTU5Njg4XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg"
+  },
+  {
+    "id": "2e5f7a9c-8b1d-4c3f-a6e2-0d9b7c1a8f77",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": "2003",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "director": "Peter Jackson",
+    "country": "New Zealand, United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzA5ZDNlZWMtM2NhNS00NDJjLTk4NDItYTRmY2EwMWZlMTY3XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "4c8e1a7b-9d2f-4e6a-b3c1-5f0a2d7e9b88",
+    "title": "Pulp Fiction",
+    "year": "1994",
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "director": "Quentin Tarantino",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGNhMDIzZTUtNTBlZi00MTRlLWFjM2ItYzViMjE3YzI5MjljXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "6f9a2c4d-1b7e-4d8f-9c3a-2e5b0f7d1c99",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": "2001",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "director": "Peter Jackson",
+    "country": "New Zealand, United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2EyZjM3NzUtNWUzMi00MTgxLWI0NTctMzY4M2VlOTdjZWRiXkEyXkFqcGdeQXVyNDUzOTQ5MjY@._V1_SX300.jpg"
+  },
+  {
+    "id": "1d7b3e9a-4c2f-4a6d-8e1b-9f0c2d5a7e10",
+    "title": "The Good, the Bad and the Ugly",
+    "year": "1966",
+    "genre": [
+      "Adventure",
+      "Western"
+    ],
+    "director": "Sergio Leone",
+    "country": "Italy, Spain, West Germany",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjJlYmNkZGItM2NhYy00MjlmLTk5NmQtNjg1NmM2ODU4OTMwXkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg"
+  },
+  {
+    "id": "8e2c5a7d-1f9b-4d3e-a6c2-7b0f1d9a2c21",
+    "title": "Forrest Gump",
+    "year": "1994",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "director": "Robert Zemeckis",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWIwODRlZTUtY2U3ZS00Yzg1LWJhNzYtMmZiYmEyNmU1NjMzXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg"
+  },
+  {
+    "id": "5a1e7c9d-3b4f-4d8a-9c2e-6f0b1d7a3e32",
+    "title": "Fight Club",
+    "year": "1999",
+    "genre": [
+      "Drama"
+    ],
+    "director": "David Fincher",
+    "country": "United States, Germany",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDIzNDU0YzEtYzE5Ni00ZjlkLTk5ZjgtNjM3NWE4YzA3Nzk3XkEyXkFqcGdeQXVyMjUzOTY1NTc@._V1_SX300.jpg"
+  },
+  {
+    "id": "9c4e1a7b-2d5f-4a6e-b8c3-1f0d2a7e4b43",
+    "title": "Inception",
+    "year": "2010",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "director": "Christopher Nolan",
+    "country": "United States, United Kingdom",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg"
+  },
+  {
+    "id": "2b7e9a1c-4d3f-4c8a-9e1b-5f0a2d7c6e54",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": "2002",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "director": "Peter Jackson",
+    "country": "New Zealand, United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGMxZTdjZmYtMmE2Ni00ZTdkLWI5NTgtNjlmMjBiNzU2MmI5XkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg"
+  },
+  {
+    "id": "7d1a5c9e-3f4b-4d8a-8c2e-9f0b1a7d5c65",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": "1980",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "director": "Irvin Kershner",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmU1NDRjNDgtMzhiMi00NjZmLTg5NGItZDNiZjU5NTU4OTE0XkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "4f2e7a9c-1b3d-4c8f-a6e2-0d5b7c1a9e76",
+    "title": "The Matrix",
+    "year": "1999",
+    "genre": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "director": "Lana Wachowski, Lilly Wachowski",
+    "country": "United States, Australia",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzQzOTk3OTAtNDQ0Zi00ZTVkLWI0MTEtMDllZjNkYzNjNTc4L2ltYWdlXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg"
+  },
+  {
+    "id": "1a9e4c7b-2d5f-4d8a-9c3e-6f0b1d7a8c87",
+    "title": "Goodfellas",
+    "year": "1990",
+    "genre": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "director": "Martin Scorsese",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2NkZjEzMDgtN2RjYy00YzM1LWI4ZmQtMjIwYjFjNmI3ZGEwXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg"
+  },
+  {
+    "id": "6c2e5a7d-1f4b-4d8a-8e3c-9f0a2d7b5e98",
+    "title": "One Flew Over the Cuckoo's Nest",
+    "year": "1975",
+    "genre": [
+      "Drama"
+    ],
+    "director": "Milos Forman",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjA0OWVhOTAtYWQxNi00YzNhLWI4ZjYtNjFjZTEyYjJlNDVlL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg"
+  },
+  {
+    "id": "3e7a1c9d-4b2f-4d8a-9c6e-5f0a1d7b2c09",
+    "title": "Se7en",
+    "year": "1995",
+    "genre": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "director": "David Fincher",
+    "country": "United States",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTUwODM5MTctZjczMi00OTk4LTg3NWUtNmVhMTAzNTNjYjcyXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg"
+  },
+  {
+    "id": "9f1c4e7a-2d5b-4d8a-8c3e-6a0f1d7b3e10",
+    "title": "Seven Samurai",
+    "year": "1954",
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "director": "Akira Kurosawa",
+    "country": "Japan",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWE4ZDdhNmMtNzE5ZC00NzExLTlhNGMtY2ZhYjYzODEzODA1XkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg"
+  }
+]
